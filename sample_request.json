@@ -4,18 +4,18 @@
     "rainIntensity": "RI1",
     "depot": {
         "id": "depot",
-        "location": {"lat": 16.4885651, "lng": 120.5945807},
+        "location": {"lat": 16.4885978, "lng": 120.5948679},
         "label": "Mock Depot"
     },
     "deliveryStops": [
         {
             "id": "stop-1",
-            "location": {"lat": 16.4723677, "lng": 120.5996959},
+            "location": {"lat": 16.4686201, "lng": 120.5960005},
             "label": "Mock Stop 1"
         },
         {
             "id": "stop-2",
-            "location": {"lat": 16.4743090, "lng": 120.6114882},
+            "location": {"lat": 16.4747503, "lng": 120.5993316},
             "label": "Mock Stop 2"
         }
     ]
