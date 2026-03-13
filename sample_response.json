@@ -1,0 +1,3836 @@
+{
+  "id": "demo-request-001",
+  "type": "balanced",
+  "rainIntensity": "RI1",
+  "graphSource": "checkpoint_snapshot",
+  "success": false,
+  "terminationReason": "step_guard_timeout",
+  "segments": [
+    {
+      "id": "segment-1",
+      "coordinates": [
+        {
+          "lat": 16.4885651,
+          "lng": 120.5945807
+        },
+        {
+          "lat": 16.4885978,
+          "lng": 120.5948679
+        }
+      ],
+      "distanceMeters": 30.83705410858743,
+      "travelTimeSeconds": 5.90496780802738,
+      "hazardScore": 1.0
+    },
+    {
+      "id": "segment-2",
+      "coordinates": [
+        {
+          "lat": 16.4885978,
+          "lng": 120.5948679
+        },
+        {
+          "lat": 16.4866847,
+          "lng": 120.5949384
+        }
+      ],
+      "distanceMeters": 279.45909204367155,
+      "travelTimeSeconds": 64.21613178875856,
+      "hazardScore": 1.6
+    },
+    {
+      "id": "segment-3",
+      "coordinates": [
+        {
+          "lat": 16.4866847,
+          "lng": 120.5949384
+        },
+        {
+          "lat": 16.4862843,
+          "lng": 120.5958047
+        }
+      ],
+      "distanceMeters": 103.09906809101824,
+      "travelTimeSeconds": 15.135820634638845,
+      "hazardScore": 0.3
+    },
+    {
+      "id": "segment-4",
+      "coordinates": [
+        {
+          "lat": 16.4862843,
+          "lng": 120.5958047
+        },
+        {
+          "lat": 16.4857796,
+          "lng": 120.5968273
+        }
+      ],
+      "distanceMeters": 124.25820708688754,
+      "travelTimeSeconds": 20.62157479314304,
+      "hazardScore": 0.6
+    },
+    {
+      "id": "segment-5",
+      "coordinates": [
+        {
+          "lat": 16.4857796,
+          "lng": 120.5968273
+        },
+        {
+          "lat": 16.4853938,
+          "lng": 120.5973342
+        }
+      ],
+      "distanceMeters": 70.00204946160378,
+      "travelTimeSeconds": 11.617361400010841,
+      "hazardScore": 0.6
+    },
+    {
+      "id": "segment-6",
+      "coordinates": [
+        {
+          "lat": 16.4853938,
+          "lng": 120.5973342
+        },
+        {
+          "lat": 16.4772978,
+          "lng": 120.6000513
+        }
+      ],
+      "distanceMeters": 1185.2114775460723,
+      "travelTimeSeconds": 226.955389317333,
+      "hazardScore": 1.0
+    },
+    {
+      "id": "segment-7",
+      "coordinates": [
+        {
+          "lat": 16.4772978,
+          "lng": 120.6000513
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 313.34640249034936,
+      "travelTimeSeconds": 52.00216892393032,
+      "hazardScore": 0.6
+    },
+    {
+      "id": "segment-8",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4728288,
+          "lng": 120.5988614
+        }
+      ],
+      "distanceMeters": 254.35641463024757,
+      "travelTimeSeconds": 42.21234115140279,
+      "hazardScore": 0.6
+    },
+    {
+      "id": "segment-9",
+      "coordinates": [
+        {
+          "lat": 16.4728288,
+          "lng": 120.5988614
+        },
+        {
+          "lat": 16.4723677,
+          "lng": 120.5996959
+        }
+      ],
+      "distanceMeters": 108.71724629136779,
+      "travelTimeSeconds": 18.042436618567418,
+      "hazardScore": 0.6
+    },
+    {
+      "id": "segment-10",
+      "coordinates": [
+        {
+          "lat": 16.4723677,
+          "lng": 120.5996959
+        },
+        {
+          "lat": 16.4728288,
+          "lng": 120.5988614
+        }
+      ],
+      "distanceMeters": 108.71724629136779,
+      "travelTimeSeconds": 18.042436618567418,
+      "hazardScore": 0.6
+    },
+    {
+      "id": "segment-11",
+      "coordinates": [
+        {
+          "lat": 16.4728288,
+          "lng": 120.5988614
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 254.35641463024757,
+      "travelTimeSeconds": 42.21234115140279,
+      "hazardScore": 0.6
+    },
+    {
+      "id": "segment-12",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-13",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-14",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-15",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-16",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-17",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-18",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-19",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-20",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-21",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-22",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-23",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-24",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-25",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-26",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-27",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-28",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-29",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-30",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-31",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-32",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-33",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-34",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-35",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-36",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-37",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-38",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-39",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-40",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-41",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-42",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-43",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-44",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-45",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-46",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-47",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-48",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-49",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-50",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-51",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-52",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-53",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-54",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-55",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-56",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-57",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-58",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-59",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-60",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-61",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-62",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-63",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-64",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-65",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-66",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-67",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-68",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-69",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-70",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-71",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-72",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-73",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-74",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-75",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-76",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-77",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-78",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-79",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-80",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-81",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-82",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-83",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-84",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-85",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-86",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-87",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-88",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-89",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-90",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-91",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-92",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-93",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-94",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-95",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-96",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-97",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-98",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-99",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-100",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-101",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-102",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-103",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-104",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-105",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-106",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-107",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-108",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-109",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-110",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-111",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-112",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-113",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-114",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-115",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-116",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-117",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-118",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-119",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-120",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-121",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-122",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-123",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-124",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-125",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-126",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-127",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-128",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-129",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-130",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-131",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-132",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-133",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-134",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-135",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-136",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-137",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-138",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-139",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-140",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-141",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-142",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-143",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-144",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-145",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-146",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-147",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-148",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-149",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-150",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-151",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-152",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-153",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-154",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-155",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-156",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-157",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-158",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-159",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-160",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-161",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-162",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-163",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-164",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-165",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-166",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-167",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-168",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-169",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-170",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-171",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-172",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-173",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-174",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-175",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-176",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-177",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-178",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-179",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-180",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-181",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-182",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-183",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-184",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-185",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-186",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-187",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-188",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-189",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-190",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-191",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-192",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-193",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-194",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-195",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-196",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-197",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-198",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-199",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-200",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-201",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-202",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-203",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-204",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-205",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-206",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-207",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-208",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-209",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-210",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-211",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-212",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-213",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-214",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-215",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-216",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-217",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-218",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-219",
+      "coordinates": [
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        },
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    },
+    {
+      "id": "segment-220",
+      "coordinates": [
+        {
+          "lat": 16.4746279,
+          "lng": 120.5999688
+        },
+        {
+          "lat": 16.4747503,
+          "lng": 120.5993316
+        }
+      ],
+      "distanceMeters": 69.34953668039772,
+      "travelTimeSeconds": 8.853132342178432,
+      "hazardScore": 0.0
+    }
+  ],
+  "blockedEdges": [
+    {
+      "id": "blocked-111",
+      "u": 59,
+      "v": 60,
+      "coordinates": [
+        {
+          "lat": 16.476728,
+          "lng": 120.6058589
+        },
+        {
+          "lat": 16.4772978,
+          "lng": 120.6000513
+        }
+      ],
+      "lengthMeters": 845.0100785370354,
+      "floodScore": 1.0,
+      "landslideScore": 0.6,
+      "edgeState": "blocked"
+    },
+    {
+      "id": "blocked-139",
+      "u": 83,
+      "v": 177,
+      "coordinates": [
+        {
+          "lat": 16.4714829,
+          "lng": 120.6059937
+        },
+        {
+          "lat": 16.4690516,
+          "lng": 120.607648
+        }
+      ],
+      "lengthMeters": 332.3738661682123,
+      "floodScore": 1.0,
+      "landslideScore": 0.6,
+      "edgeState": "blocked"
+    }
+  ],
+  "depot": {
+    "lat": 16.4885651,
+    "lng": 120.5945807
+  },
+  "deliveryStops": [
+    {
+      "id": "depot",
+      "location": {
+        "lat": 16.4885651,
+        "lng": 120.5945807
+      },
+      "sequence": 1,
+      "label": "Mock Depot"
+    },
+    {
+      "id": "stop-1",
+      "location": {
+        "lat": 16.4723677,
+        "lng": 120.5996959
+      },
+      "sequence": 2,
+      "label": "Mock Stop 1"
+    },
+    {
+      "id": "stop-2",
+      "location": {
+        "lat": 16.474309,
+        "lng": 120.6114882
+      },
+      "sequence": 3,
+      "label": "Mock Stop 2"
+    }
+  ],
+  "totalDistanceMeters": 17326.413838874625,
+  "totalTravelTimeSeconds": 2367.2676297210824,
+  "averageHazardScore": 0.036818181818181826,
+  "debug": {
+    "steps": 220,
+    "routeNodes": [
+      1,
+      5,
+      122,
+      63,
+      8,
+      23,
+      60,
+      144,
+      41,
+      66,
+      41,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151,
+      144,
+      151
+    ],
+    "completedDeliveries": 1,
+    "requiredDeliveries": 2,
+    "totalReward": -132.40822191675315,
+    "blockedEdgeCount": 2
+  }
+}
